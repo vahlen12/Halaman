@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tempat buat akun</title>
+</head>
+
+    <style>
+        body {
+            font-family: sans-serif;
+        }
+
+        .utama {
+            background-color: #fff;
+        }
+
+        .kkotak {
+            background-color: aliceblue;
+            width: 1000px;
+            height: 600px;
+            border-radius: 30px;
+            margin-top: 60px;
+            margin-left: 260px;
+        }
+
+        .huu {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .kiri {
+            width: 500px;
+            height: 600px;
+        }
+
+        .kanan {
+            height: 600px;
+            width: 500px;
+            background-color: rgb(0, 136, 255);
+        }
+
+        .judul {
+            display: flex;
+            justify-content: center;
+        }
+
+        .bagian {
+            display: grid;
+            padding: 30px;
+        }
+
+        .inputt input{
+            width: 400px;
+            height: 30px;
+            border-radius: 20px;
+            border: none;
+            background-color: white;
+        }
+
+         .inputs input{
+            width: 400px;
+            height: 30px;
+            border-radius: 20px;
+            border: none;
+            background-color: white;
+            margin-top: 30px;
+        }
+
+        .tombol {
+            margin-left: 32px;
+            margin-top: 70px;
+        }
+    </style>
+
+<body>
+    <div class="utama">
+        <div class="kkotak">
+            <div class="huu">
+            <div class="kiri">
+                <div class="judul">
+                    <h2>Registrasi Akun</h2>
+                </div>
+                <div class="bagian">
+                    <div class="inputt">
+                        <label for="username"></label>
+                        <input type="text" id="username" name="username" placeholder="Username" required>
+                    </div>
+
+                     <div class="inputs">
+                        <label for="password"></label>
+                        <input type="password" id="password" name="password" placeholder="Password" required>
+                    </div>
+                </div>
+                <div class="tombol">
+                    <form action="">
+                        <button style="background-color: rgb(0, 136, 255); border-radius: 20px; border: none; width: 400px; height: 50px; color: white;">Registrasi</button>
+                    </form>
+                </div>
+            </div>
+            <div class="kanan">
+                <div class="ju" style="color: white; margin-left: 100px; margin-top: 100px;">
+                    <h4>Selamat datang</h4>
+                    <p>Sudah ada akun, login sekarang!</p>
+                </div>
+                <div class="tomboel">
+                    <form action="">
+                        <button style="font-size: 15pt; border: 5px solid rgb(255, 255, 255); width: 400px; height: 40px; background-color: rgb(0, 136, 255); color: white; margin-left: 50px; margin-top: 40px;">Login</button>
+                    </form>
+                </div>
+                <div class="kembali">
+                    <p style="color: white; margin-left: 100px; margin-top: 220px;">Klik ini jika ingin kembali ke halaman utama</p>
+                    <form action="index.html">
+                        <button style="height: 40px; width: 100px; background-color: white; color: rgb(0, 136, 255); border: none; border-radius: 20px; margin-left: 200px;">HOME</button>
+                    </form>
+                </div>
+            </div>
+              </div>
+        </div>
+    </div>
+</body>
+</html>

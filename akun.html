@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Bergerak</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+        }
+
+        .bg-bergerak {
+            /* 1. Set gambar background */
+            background-image: url('l.png');
+            /* background-repeat: repeat-x; Mengulang gambar horizontal */
+            height: 100vh;
+            width: 100%;
+            
+            /* 2. Aplikasikan animasi */
+            animation: slideBg 10s linear infinite;
+        }
+
+        /* 3. Definisi keyframes untuk pergerakan */
+        @keyframes slideBg {
+            from { background-position: 0 0; }
+            to { background-position: -1000px 0; } /* Sesuaikan lebar gambar */
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-bergerak"></div>
+</body>
+</html>
